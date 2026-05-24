@@ -1,8 +1,8 @@
 {
   "settings": {
-    "usd_rate": 76.0,
-    "diagnostics_price_usd": 13.03,
-    "diagnostics_price_rub": 990,
+    "usd_rate": 80.0,
+    "diagnostics_price_usd": 11.25,
+    "diagnostics_price_rub": 900,
     "repair_threshold": 0.7,
     "default_purchase_price_rub": 15000,
     "default_purchase_price_usd": 197.37
@@ -41,114 +41,114 @@
     "A8900": {
       "display_name": "PAX A8900",
       "category": "POS",
-      "purchase_price_rub": 15000,
-      "purchase_price_usd": 197.37,
+      "purchase_price_rub": 15790,
+      "purchase_price_usd": 197.38,
       "defects": [
         {
           "name": "Замена корпуса (верх) 8900",
           "display_name": "Замена корпуса (верх) A8900",
           "price_usd": 46.05,
-          "price_rub": 3500
+          "price_rub": 3684
         },
         {
           "name": "Замена корпуса (низ) 8900",
           "display_name": "Замена корпуса (низ) A8900",
           "price_usd": 46.05,
-          "price_rub": 3500
+          "price_rub": 3684
         },
         {
           "name": "Замена дисплейного модуля 8900",
           "display_name": "Замена дисплейного модуля A8900",
           "price_usd": 130.26,
-          "price_rub": 9900
+          "price_rub": 10421
         },
         {
           "name": "Замена CTLS антенны 8900",
           "display_name": "Замена CTLS антенны A8900",
           "price_usd": 32.89,
-          "price_rub": 2500
+          "price_rub": 2631
         }
       ]
     },
     "AF6": {
       "display_name": "PAX AF6",
       "category": "POS",
-      "purchase_price_rub": 15000,
-      "purchase_price_usd": 197.37,
+      "purchase_price_rub": 15790,
+      "purchase_price_usd": 197.38,
       "defects": [
         {
           "name": "Замена корпуса AF6",
           "display_name": "Замена корпуса AF6",
           "price_usd": 92.11,
-          "price_rub": 7000
+          "price_rub": 7369
         },
         {
           "name": "Замена корпуса (верх) AF6",
           "display_name": "Замена корпуса (верх) AF6",
           "price_usd": 46.05,
-          "price_rub": 3500
+          "price_rub": 3684
         },
         {
           "name": "Замена корпуса (низ) AF6",
           "display_name": "Замена корпуса (низ) AF6",
           "price_usd": 46.05,
-          "price_rub": 3500
+          "price_rub": 3684
         },
         {
           "name": "Замена дисплейного модуля AF6",
           "display_name": "Замена дисплейного модуля AF6",
           "price_usd": 118.42,
-          "price_rub": 9000
+          "price_rub": 9474
         }
       ]
     },
     "D230": {
       "display_name": "PAX D230",
       "category": "POS",
-      "purchase_price_rub": 15000,
-      "purchase_price_usd": 197.37,
+      "purchase_price_rub": 15790,
+      "purchase_price_usd": 197.38,
       "defects": [
         {
           "name": "Замена корпуса D230",
           "display_name": "Замена корпуса D230",
           "price_usd": 89.47,
-          "price_rub": 6800
+          "price_rub": 7158
         },
         {
           "name": "Замена корпуса (верх) D230",
           "display_name": "Замена корпуса (верх) D230",
           "price_usd": 61.84,
-          "price_rub": 4700
+          "price_rub": 4947
         },
         {
           "name": "Замена корпуса (низ) D230",
           "display_name": "Замена корпуса (низ) D230",
-          "price_usd": 27.63,
-          "price_rub": 2100
+          "price_usd": 27.62,
+          "price_rub": 2210
         },
         {
           "name": "Замена клавиатуры D230",
           "display_name": "Замена клавиатуры D230",
           "price_usd": 14.47,
-          "price_rub": 1100
+          "price_rub": 1158
         },
         {
           "name": "Замена АКБ D230",
           "display_name": "Замена АКБ D230",
           "price_usd": 46.05,
-          "price_rub": 3500
+          "price_rub": 3684
         },
         {
           "name": "Замена платы зарядки D230",
           "display_name": "Замена платы зарядки D230",
           "price_usd": 7.89,
-          "price_rub": 600
+          "price_rub": 631
         },
         {
           "name": "Замена дисплейного модуля D230",
           "display_name": "Замена дисплейного модуля D230",
-          "price_usd": 47.37,
-          "price_rub": 3600
+          "price_usd": 47.38,
+          "price_rub": 3790
         },
         {
           "name": "Проблема с принтером D230",
@@ -160,33 +160,33 @@
           "name": "Замена смартридера D230",
           "display_name": "Замена смартридера D230",
           "price_usd": 19.74,
-          "price_rub": 1500
+          "price_rub": 1579
         }
       ]
     },
     "Q80": {
       "display_name": "PAX Q80",
       "category": "POS",
-      "purchase_price_rub": 15000,
-      "purchase_price_usd": 197.37,
+      "purchase_price_rub": 15790,
+      "purchase_price_usd": 197.38,
       "defects": [
         {
           "name": "Замена корпуса Q80",
           "display_name": "Замена корпуса Q80",
           "price_usd": 67.39,
-          "price_rub": 5122
+          "price_rub": 5391
         },
         {
           "name": "Замена корпуса (верх) Q80",
           "display_name": "Замена корпуса (верх) Q80",
           "price_usd": 40.0,
-          "price_rub": 3040
+          "price_rub": 3200
         },
         {
           "name": "Замена клавиатуры Q80",
           "display_name": "Замена клавиатуры Q80",
           "price_usd": 14.3,
-          "price_rub": 1087
+          "price_rub": 1144
         },
         {
           "name": "Проблема с принтером Q80",
@@ -198,169 +198,181 @@
           "name": "Замена антенны CTLS Q80",
           "display_name": "Замена антенны CTLS Q80",
           "price_usd": 12.04,
-          "price_rub": 915
+          "price_rub": 963
         }
       ]
     },
     "D200": {
       "display_name": "PAX D200",
       "category": "POS",
-      "purchase_price_rub": 15000,
-      "purchase_price_usd": 197.37,
+      "purchase_price_rub": 15790,
+      "purchase_price_usd": 197.38,
       "defects": [
         {
           "name": "Замена корпуса D200",
           "display_name": "Замена корпуса D200",
           "price_usd": 70.0,
-          "price_rub": 5320
+          "price_rub": 5600
         },
         {
           "name": "Замена корпуса (верх) D200",
           "display_name": "Замена корпуса (верх) D200",
-          "price_usd": 49.87,
-          "price_rub": 3790
+          "price_usd": 49.88,
+          "price_rub": 3990
         },
         {
           "name": "Замена корпуса (низ) D200",
           "display_name": "Замена корпуса (низ) D200",
-          "price_usd": 49.87,
-          "price_rub": 3790
+          "price_usd": 49.88,
+          "price_rub": 3990
         },
         {
           "name": "Замена заглушки COM порта D200",
           "display_name": "Замена заглушки COM порта D200",
           "price_usd": 5.91,
-          "price_rub": 449
+          "price_rub": 473
         },
         {
           "name": "Замена заглушки USB порта D200",
           "display_name": "Замена заглушки USB порта D200",
           "price_usd": 5.91,
-          "price_rub": 449
+          "price_rub": 473
         },
         {
           "name": "Замена дисплейного модуля D200",
           "display_name": "Замена дисплейного модуля D200",
-          "price_usd": 38.37,
-          "price_rub": 2916
+          "price_usd": 38.38,
+          "price_rub": 3070
         }
       ]
     },
     "AQSI5": {
       "display_name": "AQSI-5",
       "category": "AQSI",
-      "purchase_price_rub": 15000,
-      "purchase_price_usd": 197.37,
+      "purchase_price_rub": 15790,
+      "purchase_price_usd": 197.38,
       "defects": [
         {
           "name": "Замена корпуса AQSI5",
           "display_name": "Замена корпуса AQSI-5",
-          "price_usd": 21.47,
-          "price_rub": 1632
+          "price_usd": 21.48,
+          "price_rub": 1718
         },
         {
           "name": "Замена корпуса (верх) AQSI5",
           "display_name": "Замена корпуса (верх) AQSI-5",
           "price_usd": 12.36,
-          "price_rub": 939
+          "price_rub": 989
         },
         {
           "name": "Замена корпуса (низ) AQSI5",
           "display_name": "Замена корпуса (низ) AQSI-5",
           "price_usd": 12.36,
-          "price_rub": 939
+          "price_rub": 989
         },
         {
           "name": "Кнопочная панель со шлейфом AQSI5",
           "display_name": "Кнопочная панель со шлейфом AQSI-5",
-          "price_usd": 4.07,
-          "price_rub": 309
+          "price_usd": 4.08,
+          "price_rub": 326
         },
         {
           "name": "Кнопки резиновые AQSI5",
           "display_name": "Кнопки резиновые AQSI-5",
           "price_usd": 2.71,
-          "price_rub": 206
+          "price_rub": 217
         },
         {
           "name": "Замена USB AQSI5",
           "display_name": "Замена USB AQSI-5",
-          "price_usd": 3.22,
-          "price_rub": 245
+          "price_usd": 3.23,
+          "price_rub": 258
         },
         {
           "name": "Крышка слота SIM-карт AQSI5",
           "display_name": "Крышка слота SIM-карт AQSI-5",
           "price_usd": 1.82,
-          "price_rub": 138
+          "price_rub": 146
         },
         {
           "name": "Экран LCD с сен панель в сборе AQSI5",
           "display_name": "Экран LCD с сенс. панелью AQSI-5",
           "price_usd": 60.2,
-          "price_rub": 4575
+          "price_rub": 4816
         }
       ]
     },
     "AQSI6": {
       "display_name": "AQSI-6",
       "category": "AQSI",
-      "purchase_price_rub": 15000,
-      "purchase_price_usd": 197.37,
+      "purchase_price_rub": 15790,
+      "purchase_price_usd": 197.38,
       "defects": [
         {
           "name": "Замена корпуса (верх) AQSI6",
           "display_name": "Замена корпуса (верх) AQSI-6",
           "price_usd": 14.3,
-          "price_rub": 1087
+          "price_rub": 1144
         },
         {
           "name": "Замена корпуса (низ) AQSI6",
           "display_name": "Замена корпуса (низ) AQSI-6",
           "price_usd": 10.72,
-          "price_rub": 815
+          "price_rub": 858
         },
         {
           "name": "Кнопочная панель со шлейфом (правая) AQSI6",
           "display_name": "Кнопочная панель (правая) AQSI-6",
           "price_usd": 5.11,
-          "price_rub": 388
+          "price_rub": 409
         },
         {
           "name": "Кнопочная панель со шлейфом (левая) AQSI6",
           "display_name": "Кнопочная панель (левая) AQSI-6",
           "price_usd": 5.11,
-          "price_rub": 388
+          "price_rub": 409
         },
         {
           "name": "Кнопка правая (синяя) AQSI6",
           "display_name": "Кнопка правая (синяя) AQSI-6",
-          "price_usd": 3.32,
-          "price_rub": 252
+          "price_usd": 3.33,
+          "price_rub": 266
         },
         {
           "name": "Кнопки левые (черные) AQSI6",
           "display_name": "Кнопки левые (черные) AQSI-6",
-          "price_usd": 3.32,
-          "price_rub": 252
+          "price_usd": 3.33,
+          "price_rub": 266
         },
         {
           "name": "Замена USB AQSI6",
           "display_name": "Замена USB AQSI-6",
           "price_usd": 1.99,
-          "price_rub": 151
+          "price_rub": 159
         },
         {
           "name": "Втулки-заглушки крышки отсека чек. ленты AQSI6",
           "display_name": "Втулки-заглушки крышки AQSI-6",
           "price_usd": 1.99,
-          "price_rub": 151
+          "price_rub": 159
         },
         {
           "name": "Экран LCD с сен панель в сборе AQSI6",
           "display_name": "Экран LCD с сенс. панелью AQSI-6",
-          "price_usd": 62.0,
-          "price_rub": 4712
+          "price_usd": 0.0,
+          "price_rub": 0
+        },
+        {
+          "name": "Замена крышки принтера AQSI6",
+          "display_name": "Замена крышки принтера AQSI-6",
+          "price_usd": 0.0,
+          "price_rub": 0
+        },
+        {
+          "name": "Полная замена корпуса AQSI6",
+          "display_name": "Полная замена корпуса AQSI-6",
+          "price_usd": 0.0,
+          "price_rub": 0
         }
       ]
     }
@@ -371,7 +383,7 @@
         "name": "Чистка/отмывка",
         "display_name": "Чистка/отмывка",
         "price_usd": 7.24,
-        "price_rub": 550
+        "price_rub": 579
       },
       {
         "name": "Не включается",
@@ -397,49 +409,49 @@
         "name": "Чистка/отмывка",
         "display_name": "Чистка/отмывка",
         "price_usd": 10.26,
-        "price_rub": 780
+        "price_rub": 821
       },
       {
         "name": "Не включается",
         "display_name": "Не включается",
         "price_usd": 13.34,
-        "price_rub": 1014
+        "price_rub": 1067
       },
       {
         "name": "2can",
         "display_name": "2can",
         "price_usd": 13.34,
-        "price_rub": 1014
+        "price_rub": 1067
       },
       {
         "name": "android.process.media",
         "display_name": "android.process.media",
         "price_usd": 13.34,
-        "price_rub": 1014
+        "price_rub": 1067
       },
       {
         "name": "Касса запаролена",
         "display_name": "Касса запаролена",
         "price_usd": 13.34,
-        "price_rub": 1014
+        "price_rub": 1067
       },
       {
         "name": "Не обновляется",
         "display_name": "Не обновляется",
         "price_usd": 13.34,
-        "price_rub": 1014
+        "price_rub": 1067
       },
       {
         "name": "Розничные прошивки",
         "display_name": "Розничные прошивки",
         "price_usd": 13.34,
-        "price_rub": 1014
+        "price_rub": 1067
       },
       {
         "name": "Нет памяти",
         "display_name": "Нет памяти",
         "price_usd": 13.34,
-        "price_rub": 1014
+        "price_rub": 1067
       },
       {
         "name": "Не заряжает АКБ",
@@ -450,8 +462,8 @@
       {
         "name": "tamper",
         "display_name": "Tamper",
-        "price_usd": 18.47,
-        "price_rub": 1404
+        "price_usd": 18.48,
+        "price_rub": 1478
       },
       {
         "name": "Замена разъема АКБ",
@@ -462,6 +474,42 @@
       {
         "name": "Проблема со связью",
         "display_name": "Проблема со связью",
+        "price_usd": 0.01,
+        "price_rub": 1
+      },
+      {
+        "name": "Принтер не печатает",
+        "display_name": "Принтер не печатает",
+        "price_usd": 0.01,
+        "price_rub": 1
+      },
+      {
+        "name": "Принтер не видит бумагу",
+        "display_name": "Принтер не видит бумагу",
+        "price_usd": 0.01,
+        "price_rub": 1
+      },
+      {
+        "name": "Сенсор (не работает полностью или не работает в некоторых местах)",
+        "display_name": "Сенсор (не работает полностью или не работает в некоторых местах)",
+        "price_usd": 0.01,
+        "price_rub": 1
+      },
+      {
+        "name": "Чип ридер",
+        "display_name": "Чип ридер",
+        "price_usd": 0.01,
+        "price_rub": 1
+      },
+      {
+        "name": "NFC",
+        "display_name": "NFC",
+        "price_usd": 0.01,
+        "price_rub": 1
+      },
+      {
+        "name": "jpay",
+        "display_name": "jpay",
         "price_usd": 0.01,
         "price_rub": 1
       }
